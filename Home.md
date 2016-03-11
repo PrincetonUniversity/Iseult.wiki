@@ -13,7 +13,10 @@ Below is the list of what should be completed before beta:
 
 # Longer Term Goals:
 
+Below are longer term improvements that I may make to Iseult:
+
 * directly save gifs using imagemagick
-* ability to save iseult settings as a json object so you can customize the default plots that are loaded
-* add a button to the toolbar that one clicks before clicking on the subplot so that subplot settings are more discoverable.
+* ability to save Iseult settings as a json object so you can customize the default plots that are loaded
+* change the way that subplot settings are opened to a way that is more discoverable and that doesn't interfere with the right-click functions of matplotlib toolbar.
+* figure out a way to re-grid the particle histograms when zooming. The tough part is doing this in a manner that does not significantly affect performance.
 * more plot types
