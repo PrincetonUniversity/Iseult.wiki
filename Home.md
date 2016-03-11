@@ -9,7 +9,7 @@ Below is the list of what should be completed before beta:
 1. Measure eps_e and eps_p
 2. Measure power-law index of electrons and protons
 3. Record movies (as a bunch of *.pngs to make into gifs)
-4. Save the histogram particle data in the data dict (This should greatly decrease time when returning to plots)
+4. (Done!) Save the histogram particle data in the data dict (This should greatly decrease time when returning to plots)
 
 # Longer Term Goals:
 
