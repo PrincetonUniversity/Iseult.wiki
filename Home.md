@@ -1,16 +1,19 @@
 Welcome to the Iseult wiki!
 
-Iseult is a GUI for interacting with 2D Tristan-MP simulations. It's written in python using TkInter for the GUI and matplotlib for plotting. It's nearing the beta phase
+Iseult is a GUI for interacting with 2D Tristan-MP simulations. It's written in python using TkInter for the GUI and matplotlib for plotting. To change a subplot settings, right click directly on the subplot. It's nearing the beta phase
 
-# Roadmap
+# Roadmap to beta release
 
 Below is the list of what should be completed before beta: 
 
 1. Measure eps_e and eps_p
 2. Measure power-law index of electrons and protons
 3. Record movies (as a bunch of *.pngs to make into gifs)
-4. Save the histogrammed particle data in the data dict (This should greatly decrease time when returning to plots)
+4. Save the histogram particle data in the data dict (This should greatly decrease time when returning to plots)
 
-Longer term goals:
+# Longer Term Goals:
 
-1.
+* directly save gifs using imagemagick
+* ability to save iseult settings as a json object so you can customize the default plots that are loaded
+* add a button to the toolbar that one clicks before clicking on the subplot so that subplot settings are more discoverable.
+* more plot types
