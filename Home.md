@@ -18,7 +18,7 @@ Below is the list of what should be completed quickly:
 
 Below are longer term improvements that I may make to Iseult, with ideas on how to implement them:
 
-* Anatoly: " I miss from wid is the slider to take some power of the image, e.g. plot sign(array)*abs(array)^s, where the slider changes s from 0 to 1." -> I think the best way to do this is through a custom cnorm in matplotlib... Need to see if it is possible to define your own. This is basically a way of changing the gamma of an image that also saves your sign.
+* Anatoly: "What I miss from wid is the slider to take some power of the image, e.g. plot sign(array)*abs(array)^s, where the slider changes s from 0 to 1." -> Implemented without the slider
 * Dam: "...dock the dialogue windows? they pop up as separated by the main window, and sometimes are far away, sometimes they get hidden."-> Main idea is to have a panel on the left that the popups go into. Unsure how to implement in TKinter.
 * directly save movies -> Either using matplotlib's built in saver or writing a bash script to create it using imagemagick.
 * change the way that subplot settings are opened to a way that is more discoverable and that doesn't interfere with the right-click functions of matplotlib toolbar. -> One idea, add a button to the interactive toolbar that you have to click first then you click the subplot. (downside, more clicking.) Other idea, ctrl+click? Downside, not discoverable, but could add a thing to the plot explaining it. 
