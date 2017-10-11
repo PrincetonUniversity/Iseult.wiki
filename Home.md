@@ -1,14 +1,15 @@
 Welcome to the Iseult wiki!
 
-Iseult is a GUI for interacting with 2D Tristan-MP simulations. It's written in python using TkInter for the GUI and matplotlib for plotting. To change a subplot settings, right click directly on the subplot. It's nearing the beta phase
+Iseult is a GUI for interacting with 2D Tristan-MP simulations. It's written in python using TkInter for the GUI and matplotlib for plotting. To change a subplot settings, right click directly on the subplot. We need to re-write it for 2.0
 
-# Roadmap to beta release
-
-Below is the list of what should be completed on shorter time scales: 
-
-1. Measure eps_e and eps_p properly
-3. Choose better defaults for the x and y limits in the spectra plots.
-7. Ability to save Iseult settings. I think the best way is as a readable json object/config file so you could edit it outside of iseult.
+# Roadmap to 2.0
+1) Migrate to python 3 & Numba with parallelized vectorization.
+2) Re-write in QT5 
+3) No longer lay out canvas with matplotlib, use QT to allocate the grid to allow for non-matplotlib plots (mayavi? OpenGL, etc). Add ability to drag subplots.
+4) Abstract out the simulation to a class that is passed to the subpanels. Allows for multiple sims in the same window or even same plot (in case of spectra).
+5) Differentiate between an interactive mode that is slow to load but allows for exploration of the data, and a static mode that either loads a cached, static image, or a subsampled array.
+6) Add a render button that renders all the timesteps in the static mode. Dragging the playback bar after pressing render should achieve frame rates > 20 fps.
+7)
 
 # Longer Term Goals:
 
